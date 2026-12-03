@@ -7,6 +7,7 @@ import Education from "./sections/Education";
 import Hero from "./sections/Hero";
 import Stack from "./sections/Stack";
 import Projects from "./sections/Projects";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
         <div id="stack"><Stack /></div>
         <div id="contact"><Contact /></div>
       </div>
+      <Analytics />
     </div>
   );
 }
