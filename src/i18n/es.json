@@ -22,6 +22,11 @@
     "title": "Carrera",
     "subtitle": "Dónde he trabajado",
     "present": "Actualidad",
+    "easygoband": {
+      "position": "Desarrollador de software de Integración",
+      "location": "Castellón de la Plana, España",
+      "description": "• Desarrollo de integraciones con sistemas externos de terceros como Simphony y Opera.\n\n• Diseño e implementación de microservicios backend y servicios de comunicación utilizando tecnologías como TypeScript, Node.js, NestJS, Kotlin y C#.\n\n• Desarrollo de sistemas de lectura e interacción con dispositivos NFC para soluciones de control de acceso y gestión de usuarios en tiempo real."
+    },
     "tineverse": {
       "position": "Ingeniero de software",
       "location": "Benicàssim, España",

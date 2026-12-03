@@ -22,6 +22,11 @@
     "title": "Career",
     "subtitle": "Where I've worked",
     "present": "Present",
+    "easygoband": {
+      "position": "Integration Software Developer",
+      "location": "Castellón de la Plana, Spain",
+      "description": "• Development of integrations with external third-party systems such as Simphony and Opera.\n\n• Design and implementation of backend microservices and communication services using technologies such as TypeScript, Node.js, NestJS, Kotlin, and C#.\n\n• Development of reading and interaction systems with NFC devices for real-time access control and user management solutions."
+    },
     "tineverse": {
       "position": "Software Engineer",
       "location": "Benicàssim, Spain",

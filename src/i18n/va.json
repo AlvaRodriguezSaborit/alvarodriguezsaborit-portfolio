@@ -22,6 +22,11 @@
     "title": "Carrera",
     "subtitle": "On he treballat",
     "present": "Actualitat",
+    "easygoband": {
+      "position": "Desenvolupador de programari d'Integració",
+      "location": "Castelló de la Plana, Espanya",
+      "description": "• Desenvolupament d'integracions amb sistemes externs de tercers com Simphony i Opera.\n\n• Disseny i implementació de microserveis backend i serveis de comunicació utilitzant tecnologies com TypeScript, Node.js, NestJS, Kotlin i C#.\n\n• Desenvolupament de sistemes de lectura i interacció amb dispositius NFC per a solucions de control d'accés i gestió d'usuaris en temps real."
+    },
     "tineverse": {
       "position": "Enginyer de programari",
       "location": "Benicàssim, Espanya",

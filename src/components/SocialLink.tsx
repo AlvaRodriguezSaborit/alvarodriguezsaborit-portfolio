@@ -28,11 +28,11 @@ export default function SocialLink({
       href={externalLink}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-2 cursor-pointer text-black hover:text-black no-underline"
+      className="inline-flex items-center gap-2 cursor-pointer text-black hover:text-black no-underline max-w-full min-w-0"
       onMouseEnter={() => setShowLabel(true)}
       onMouseLeave={() => setShowLabel(false)}
     >
-      {icon}
+      <span className="shrink-0">{icon}</span>
       <motion.span
         initial={{ opacity: 0, x: -10 }}
         animate={{
@@ -40,7 +40,7 @@ export default function SocialLink({
           x: showLabel ? 0 : -10,
         }}
         transition={{ duration: 0.3 }}
-        className="bg-white p-2 rounded-2xl font-semibold hidden sm:inline-flex text-sm md:text-base"
+        className="bg-white px-2 py-1 xl:p-2 rounded-2xl font-semibold hidden sm:inline-block text-xs xl:text-sm 2xl:text-base truncate min-w-0"
       >
         {label}
       </motion.span>

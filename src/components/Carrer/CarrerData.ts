@@ -9,6 +9,13 @@ export interface CarrerSectionProps {
 
 export const carrerData: CarrerSectionProps[] = [
   {
+    startDate: new Date("2026-10"),
+    position: "career.easygoband.position",
+    company: "Easygoband",
+    description: "career.easygoband.description",
+    location: "career.easygoband.location",
+  },
+  {
     startDate: new Date("2025-02"),
     endDate: new Date("2026-05"),
     position: "career.tineverse.position",
